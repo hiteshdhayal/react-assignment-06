@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #f3f4f6; /* Light gray background */
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #333;
+  }
+}
+
+.tacky-banner {
+  background: repeating-linear-gradient(
+    45deg,
+    #ff0000,
+    #ff0000 10px,
+    #ffeb3b 10px,
+    #ffeb3b 20px
+  );
+}
+
+.tacky-bg {
+  background: radial-gradient(circle, #ff007f 0%, #ff0000 100%);
+}
